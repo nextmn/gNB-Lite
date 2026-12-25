@@ -7,7 +7,7 @@ require (
 	github.com/nextmn/json-api v0.1.1
 	github.com/nextmn/logrus-formatter v0.3.0
 	github.com/sirupsen/logrus v1.10.2
-	github.com/urfave/cli/v3 v3.15.2
+	github.com/urfave/cli/v3 v3.16.1
 	github.com/wmnsk/go-gtp v0.8.12
 	go.yaml.in/yaml/v4 v4.0.0
 )
